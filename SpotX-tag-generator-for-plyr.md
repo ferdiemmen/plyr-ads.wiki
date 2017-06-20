@@ -1,3 +1,8 @@
+    var player = plyr.setup();
+    plyrAds.setup(player, {
+        adTagUrl: _getAdsUrl(player)
+    });
+    
     function _getAdsUrl(player) {
         var tag = 'https://search.spotxchange.com/vast/2.0/85394?VPAID=JS' +
                   '&content_page_url=__content_page_url__' +
